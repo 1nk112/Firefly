@@ -31,6 +31,8 @@ export const fontsList: FontDefinition[] = [
 		name: "Zen Maru Gothic",
 		cssVariable: "--font-zen-maru-gothic",
 		provider: "fontsource",
+		// 关闭回退字体度量优化：构建时会去 jsdelivr 拉字体文件，国内网络拉不到就会启动失败
+		optimizedFallbacks: false,
 		weights: ["300", "400", "500", "600", "700"],
 		styles: ["normal"],
 		subsets: ["latin", "cyrillic"],
@@ -40,6 +42,8 @@ export const fontsList: FontDefinition[] = [
 		name: "Inter",
 		cssVariable: "--font-inter",
 		provider: "fontsource",
+		// 关闭回退字体度量优化：构建时会去 jsdelivr 拉字体文件，国内网络拉不到就会启动失败
+		optimizedFallbacks: false,
 		weights: ["300", "400", "500", "600", "700"],
 		styles: ["normal"],
 		subsets: ["latin", "cyrillic"],
@@ -49,6 +53,8 @@ export const fontsList: FontDefinition[] = [
 		name: "JetBrains Mono",
 		cssVariable: "--font-jetbrains-mono",
 		provider: "fontsource",
+		// 关闭回退字体度量优化：构建时会去 jsdelivr 拉字体文件，国内网络拉不到就会启动失败
+		optimizedFallbacks: false,
 		weights: ["400", "700"],
 		styles: ["normal"],
 		subsets: ["latin", "cyrillic"],
