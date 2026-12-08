@@ -27,5 +27,11 @@ export const profileConfig: ProfileConfig = {
 			url: "https://github.com/1nk112",
 			showName: false,
 		},
+		{
+			name: "QQ 3172541371",
+			icon: "simple-icons:qq",
+			url: "https://wpa.qq.com/msgrd?v=3&uin=3172541371&site=qq&menu=yes",
+			showName: false,
+		},
 	],
 };
