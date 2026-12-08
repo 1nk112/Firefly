@@ -4,7 +4,7 @@ published: 2026-12-08
 description: 站点搭好了，先把地基记一下。
 tags:
   - 随笔
-  - [Pwn]
+  - Pwn
 category: 记录
 draft: false
 pinned: true
