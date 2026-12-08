@@ -30,34 +30,46 @@ export const fontsList: FontDefinition[] = [
 	{
 		name: "Zen Maru Gothic",
 		cssVariable: "--font-zen-maru-gothic",
-		provider: "fontsource",
-		// 关闭回退字体度量优化：构建时会去 jsdelivr 拉字体文件，国内网络拉不到就会启动失败
-		optimizedFallbacks: false,
-		weights: ["300", "400", "500", "600", "700"],
-		styles: ["normal"],
-		subsets: ["latin", "cyrillic"],
+		// 本地字体：文件在 public/assets/fonts/ 下，构建和运行都不再访问 jsdelivr
+		provider: "local",
+		options: {
+			variants: [
+				{ src: ["./public/assets/fonts/zen-maru-gothic-latin-300-normal.woff2"], weight: "300", style: "normal" },
+				{ src: ["./public/assets/fonts/zen-maru-gothic-latin-400-normal.woff2"], weight: "400", style: "normal" },
+				{ src: ["./public/assets/fonts/zen-maru-gothic-latin-500-normal.woff2"], weight: "500", style: "normal" },
+				{ src: ["./public/assets/fonts/zen-maru-gothic-latin-700-normal.woff2"], weight: "700", style: "normal" },
+			],
+		},
+		display: "swap",
 		fallbacks: ["sans-serif"],
 	},
 	{
 		name: "Inter",
 		cssVariable: "--font-inter",
-		provider: "fontsource",
-		// 关闭回退字体度量优化：构建时会去 jsdelivr 拉字体文件，国内网络拉不到就会启动失败
-		optimizedFallbacks: false,
-		weights: ["300", "400", "500", "600", "700"],
-		styles: ["normal"],
-		subsets: ["latin", "cyrillic"],
+		provider: "local",
+		options: {
+			variants: [
+				{ src: ["./public/assets/fonts/inter-latin-300-normal.woff2"], weight: "300", style: "normal" },
+				{ src: ["./public/assets/fonts/inter-latin-400-normal.woff2"], weight: "400", style: "normal" },
+				{ src: ["./public/assets/fonts/inter-latin-500-normal.woff2"], weight: "500", style: "normal" },
+				{ src: ["./public/assets/fonts/inter-latin-600-normal.woff2"], weight: "600", style: "normal" },
+				{ src: ["./public/assets/fonts/inter-latin-700-normal.woff2"], weight: "700", style: "normal" },
+			],
+		},
+		display: "swap",
 		fallbacks: ["sans-serif"],
 	},
 	{
 		name: "JetBrains Mono",
 		cssVariable: "--font-jetbrains-mono",
-		provider: "fontsource",
-		// 关闭回退字体度量优化：构建时会去 jsdelivr 拉字体文件，国内网络拉不到就会启动失败
-		optimizedFallbacks: false,
-		weights: ["400", "700"],
-		styles: ["normal"],
-		subsets: ["latin", "cyrillic"],
+		provider: "local",
+		options: {
+			variants: [
+				{ src: ["./public/assets/fonts/jetbrains-mono-latin-400-normal.woff2"], weight: "400", style: "normal" },
+				{ src: ["./public/assets/fonts/jetbrains-mono-latin-700-normal.woff2"], weight: "700", style: "normal" },
+			],
+		},
+		display: "swap",
 		fallbacks: [
 			"ui-monospace",
 			"SFMono-Regular",

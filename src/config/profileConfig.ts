@@ -27,12 +27,5 @@ export const profileConfig: ProfileConfig = {
 			url: "https://github.com/1nk112",
 			showName: false,
 		},
-		{
-			name: "Email",
-			icon: "fa7-solid:envelope",
-			url: "mailto:u1nk112@163.com",
-			showName: false,
-		},
-		
 	],
 };
