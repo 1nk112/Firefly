@@ -56,13 +56,13 @@ export const siteConfig: SiteConfig = {
 
 	// 站点关键词
 	keywords: [
-		"Firefly",
-		"Fuwari",
-		"Astro",
-		"ACGN",
+		"Pwn",
+		"CTF",
+		"C语言",
+		"二进制",
 		"博客",
-		"技术博客",
-		"静态博客",
+		"逆向",
+		"排球",
 	],
 
 	// 主题色
